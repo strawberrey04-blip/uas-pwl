@@ -30,8 +30,8 @@
             <div class="kontak-info-card">
                 <div class="kontak-info-icon">📍</div>
                 <h4>Alamat</h4>
-                <p>Jl. Desa Sehat No. 1</p>
-                <p>Desa/Kelurahan, Palembang</p>
+                <p>Jl. Kol Burlian Dusun III</p>
+                <p>Desa Pusar </p>
                 <a href="https://maps.google.com" target="_blank" class="kontak-info-link">Lihat di Maps →</a>
             </div>
             <div class="kontak-info-card kontak-info-card-red">
